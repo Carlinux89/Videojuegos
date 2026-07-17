@@ -1,0 +1,115 @@
+/* ==========================
+   CONTENEDOR PRINCIPAL
+========================== */
+
+.error404 {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    background: linear-gradient(135deg,
+            #0f172a,
+            #1e293b);
+
+    text-align: center;
+}
+
+/* ==========================
+   TARJETA
+========================== */
+
+.error404-contenido {
+    max-width: 600px;
+    padding: 40px;
+
+    background: white;
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ==========================
+   404
+========================== */
+
+.error404 h1 {
+    font-size: 8rem;
+    font-weight: 800;
+    margin: 0;
+
+    color: #4f46e5;
+    line-height: 1;
+}
+
+/* ==========================
+   TITULO
+========================== */
+
+.error404 h2 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+    font-size: 2rem;
+    color: #1f2937;
+}
+
+/* ==========================
+   TEXTO
+========================== */
+
+.error404 p {
+    font-size: 1rem;
+    color: #6b7280;
+
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* ==========================
+   BOTON
+========================== */
+
+.btn-volver {
+    display: inline-block;
+
+    padding: 12px 24px;
+
+    background-color: #4f46e5;
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.btn-volver:hover {
+    background-color: #4338ca;
+    transform: translateY(-2px);
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 768px) {
+
+    .error404-contenido {
+        padding: 30px 20px;
+    }
+
+    .error404 h1 {
+        font-size: 5rem;
+    }
+
+    .error404 h2 {
+        font-size: 1.5rem;
+    }
+
+}

@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import "./TablaVideojuegos.css";
 
 function Progreso({ valor }) {
@@ -15,7 +16,14 @@ function Progreso({ valor }) {
     );
 }
 
-function TablaVideojuegos({ videoJuegos }) {
+function TablaVideojuegos({ videoJuegos, onEliminar }) {
+
+    const navigate = useNavigate();
+
+    function manejarEditar(juego) {
+        navigate('/editar/', { state: { juego: juego } });
+    }
+
     return (
         <div className="contenedor">
 
@@ -36,6 +44,7 @@ function TablaVideojuegos({ videoJuegos }) {
                             <th>Precio</th>
                             <th>Disponible</th>
                             <th>Progreso</th>
+                            <th>Accion</th>
                         </tr>
                     </thead>
 
@@ -63,6 +72,19 @@ function TablaVideojuegos({ videoJuegos }) {
                                     <Progreso
                                         valor={juego.progreso * 100}
                                     />
+                                </td>
+
+                                <td className="acciones">
+                                    <button className="btn-editar"
+                                        onClick={() => manejarEditar(juego)}>
+                                        Editar
+                                    </button>
+
+                                    <button
+                                        className="btn-eliminar"
+                                        onClick={() => onEliminar(juego.id)}>
+                                        Eliminar
+                                    </button>
                                 </td>
 
                             </tr>

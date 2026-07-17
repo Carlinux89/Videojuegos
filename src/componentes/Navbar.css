@@ -1,0 +1,81 @@
+/* ===== NAVBAR ===== */
+
+nav {
+    background-color: white;
+    color: #2563eb;
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+}
+
+/* Logo */
+
+nav span {
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Contenedor de enlaces */
+
+nav div {
+    display: flex;
+    gap: 15px;
+}
+
+/* Enlaces */
+
+nav a {
+    text-decoration: none;
+    color: black;
+
+    padding: 8px 14px;
+
+    border-radius: 6px;
+
+    transition: background .3s,
+        transform .2s;
+}
+
+/* Hover */
+
+nav a:hover {
+    background-color: rgba(10, 17, 211, 0.929);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Enlace activo al hacer clic */
+
+nav a:active {
+    transform: scale(.97);
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav div {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav a {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}

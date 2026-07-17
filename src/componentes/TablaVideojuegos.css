@@ -33,6 +33,7 @@
 /* RESPONSIVE TABLE */
 
 .tabla-responsive {
+    width: 100%;
     overflow-x: auto;
 }
 
@@ -40,6 +41,8 @@
 
 .tabla-videojuegos {
     width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
     border-collapse: collapse;
     background: white;
     border-radius: 15px;
@@ -57,14 +60,14 @@
 .tabla-videojuegos th {
     padding: 15px;
     text-align: left;
-    font-size: 14px;
+    font-size: 12px;
 }
 
 /* FILAS */
 
 .tabla-videojuegos td {
     padding: 15px;
-    border-bottom: 1px solid #eeeeee;
+    border-bottom: 1px solid #4f46e5;
 }
 
 .tabla-videojuegos tbody tr {
@@ -103,8 +106,8 @@
 }
 
 .barra-fondo {
-    width: 120px;
-    height: 20px;
+    width: 50px;
+    height: 10px;
     background: #e5e7eb;
     border-radius: 20px;
     overflow: hidden;
@@ -117,6 +120,47 @@
             #16a34a);
     border-radius: 20px;
     transition: width 0.5s ease;
+}
+
+/* Acciones */
+
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+/* Botón editar */
+
+.btn-editar {
+    border: none;
+    background-color: #3b82f6;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.btn-editar:hover {
+    background-color: #2563eb;
+}
+
+/* Botón eliminar */
+
+.btn-eliminar {
+    border: none;
+    background-color: #ef4444;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 200;
+}
+
+.btn-eliminar:hover {
+    background-color: #dc2626;
 }
 
 /* RESPONSIVE TABLET */
