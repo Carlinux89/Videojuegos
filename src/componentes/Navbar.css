@@ -1,69 +1,118 @@
-/* ===== NAVBAR ===== */
+/* ==========================
+   NAVBAR
+========================== */
 
 nav {
-    background-color: white;
-    color: #2563eb;
-    padding: 15px 30px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
 
-    box-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+    padding: 18px 32px;
+
+    background: #111827;
+
+    border-bottom: 4px solid #2563eb;
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.12);
 }
 
-/* Logo */
+/* ==========================
+   LOGO
+========================== */
 
 nav span {
-    font-size: 1.4rem;
-    font-weight: bold;
+    font-size: 1.8rem;
+    font-weight: 800;
+
+    color: #ffffff;
+
     letter-spacing: 1px;
+
+    cursor: default;
 }
 
-/* Contenedor de enlaces */
+/* ==========================
+   MENU
+========================== */
 
 nav div {
     display: flex;
-    gap: 15px;
+    gap: 14px;
 }
 
-/* Enlaces */
+/* ==========================
+   LINKS
+========================== */
 
 nav a {
     text-decoration: none;
-    color: black;
 
-    padding: 8px 14px;
+    color: #e5e7eb;
 
-    border-radius: 6px;
+    font-weight: 600;
 
-    transition: background .3s,
-        transform .2s;
+    padding: 10px 16px;
+
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
 }
 
-/* Hover */
+/* ==========================
+   HOVER
+========================== */
 
 nav a:hover {
-    background-color: rgba(10, 17, 211, 0.929);
+    background: #2563eb;
+
     color: white;
+
     transform: translateY(-2px);
 }
 
-/* Enlace activo al hacer clic */
+/* ==========================
+   LINK ACTIVO VISUAL
+========================== */
 
-nav a:active {
-    transform: scale(.97);
+nav a:focus {
+    outline: none;
+
+    box-shadow:
+        0 0 0 4px rgba(37, 99, 235, 0.2);
 }
 
-/* ========================= */
-/* RESPONSIVE */
-/* ========================= */
+/* ==========================
+   TABLET
+========================== */
 
 @media (max-width: 768px) {
 
     nav {
+        padding: 16px 20px;
+    }
+
+    nav span {
+        font-size: 1.4rem;
+    }
+
+    nav a {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+
+}
+
+/* ==========================
+   CELULAR
+========================== */
+
+@media (max-width: 480px) {
+
+    nav {
         flex-direction: column;
-        gap: 15px;
+        gap: 16px;
+
         text-align: center;
     }
 
@@ -73,9 +122,11 @@ nav a:active {
     }
 
     nav a {
-        display: block;
         width: 100%;
-        box-sizing: border-box;
+    }
+
+    nav span {
+        font-size: 1.2rem;
     }
 
 }

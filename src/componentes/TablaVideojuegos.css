@@ -1,103 +1,148 @@
-/* RESET BÁSICO */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-/* CONTENEDOR GENERAL */
+/* ==========================
+   CONTENEDOR GENERAL
+========================== */
 
 .contenedor {
-    max-width: 1200px;
+    width: min(1400px, 95%);
     margin: 30px auto;
     padding: 20px;
-    font-family: Arial, Helvetica, sans-serif;
 }
 
-/* ENCABEZADO */
+/* ==========================
+   ENCABEZADO
+========================== */
 
 .encabezado {
-    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+
+    padding: 20px;
+
+    background: #ffffff;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.08);
 }
 
 .encabezado h2 {
-    color: #2c3e50;
-    margin-bottom: 8px;
+    color: #111827;
+    font-size: 2rem;
+    font-weight: 700;
 }
 
 .encabezado p {
-    color: #7f8c8d;
+    background: #2563eb;
+    color: white;
+
+    padding: 8px 16px;
+
+    border-radius: 30px;
+
+    font-weight: 600;
 }
 
-/* RESPONSIVE TABLE */
+/* ==========================
+   TABLA RESPONSIVE
+========================== */
 
 .tabla-responsive {
-    width: 100%;
     overflow-x: auto;
 }
 
-/* TABLA */
+/* ==========================
+   TABLA
+========================== */
 
 .tabla-videojuegos {
     width: 100%;
-    max-width: 100%;
-    table-layout: fixed;
+
     border-collapse: collapse;
+
     background: white;
-    border-radius: 15px;
+
+    border-radius: 18px;
+
     overflow: hidden;
-    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.08);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
-/* CABECERA */
+/* ==========================
+   CABECERA
+========================== */
 
 .tabla-videojuegos thead {
-    background: #4f46e5;
+    background: #1e293b;
     color: white;
 }
 
 .tabla-videojuegos th {
-    padding: 15px;
+    padding: 16px 14px;
+
     text-align: left;
-    font-size: 12px;
+
+    font-size: 0.9rem;
+
+    letter-spacing: 0.5px;
+
+    text-transform: uppercase;
 }
 
-/* FILAS */
+/* ==========================
+   FILAS
+========================== */
 
 .tabla-videojuegos td {
-    padding: 15px;
-    border-bottom: 1px solid #4f46e5;
+    padding: 14px;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    color: #374151;
 }
 
 .tabla-videojuegos tbody tr {
-    transition: 0.3s;
+    transition: all 0.3s ease;
 }
 
 .tabla-videojuegos tbody tr:hover {
-    background-color: #f8f9ff;
+    background: #f8fafc;
 }
 
-/* BADGES DISPONIBILIDAD */
+/* ==========================
+   ESTADOS
+========================== */
 
 .estado {
+    display: inline-block;
+
     padding: 6px 12px;
-    border-radius: 20px;
-    font-size: 13px;
-    font-weight: bold;
+
+    border-radius: 30px;
+
+    font-size: 0.8rem;
+
+    font-weight: 700;
 }
 
 .disponible {
-    background-color: #d4edda;
-    color: #155724;
+    background: #dcfce7;
+    color: #15803d;
 }
 
 .no-disponible {
-    background-color: #f8d7da;
-    color: #721c24;
+    background: #fee2e2;
+    color: #b91c1c;
 }
 
-/* PROGRESO */
+/* ==========================
+   PROGRESO
+========================== */
 
 .progreso-container {
     display: flex;
@@ -106,64 +151,101 @@
 }
 
 .barra-fondo {
-    width: 50px;
+    width: 100px;
     height: 10px;
+
     background: #e5e7eb;
-    border-radius: 20px;
+
+    border-radius: 30px;
+
     overflow: hidden;
 }
 
 .barra-progreso {
     height: 100%;
+
     background: linear-gradient(90deg,
             #22c55e,
             #16a34a);
-    border-radius: 20px;
+
+    border-radius: 30px;
+
     transition: width 0.5s ease;
 }
 
-/* Acciones */
+.progreso-container small {
+    font-weight: 600;
+    color: #6b7280;
+}
+
+/* ==========================
+   ACCIONES
+========================== */
 
 .acciones {
     display: flex;
+    gap: 1px;
+    justify-content: center;
     flex-wrap: wrap;
-    gap: 5px;
 }
 
-/* Botón editar */
+/* ==========================
+   BOTON EDITAR
+========================== */
 
 .btn-editar {
     border: none;
-    background-color: #3b82f6;
+
+    background: #3b82f6;
     color: white;
-    padding: 5px 10px;
+
+    padding: 4px 8px;
+
     border-radius: 8px;
+
     cursor: pointer;
-    font-weight: 600;
-    font-size: 13px;
+
+    font-size: 9px;
+    font-weight: 200;
+
+    transition: all 0.3s ease;
 }
 
 .btn-editar:hover {
-    background-color: #2563eb;
+    background: #2563eb;
+    transform: translateY(-2px);
 }
 
-/* Botón eliminar */
+/* ==========================
+   BOTON ELIMINAR
+========================== */
 
 .btn-eliminar {
     border: none;
-    background-color: #ef4444;
+
+    background: #ef4444;
     color: white;
-    padding: 5px 10px;
-    border-radius: 5px;
+
+    padding: 4px px;
+
+    border-radius: 8px;
+
     cursor: pointer;
-    font-weight: 200;
+
+    font-size: 9px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
 }
 
 .btn-eliminar:hover {
-    background-color: #dc2626;
+    background: #dc2626;
+    transform: translateY(-2px);
 }
 
-/* RESPONSIVE TABLET */
+/* ==========================
+   TABLET
+========================== */
 
 @media (max-width: 768px) {
 
@@ -171,28 +253,39 @@
         padding: 10px;
     }
 
-    .tabla-videojuegos th,
-    .tabla-videojuegos td {
-        padding: 10px;
-        font-size: 14px;
+    .encabezado {
+        flex-direction: column;
+        gap: 10px;
+
+        text-align: center;
+    }
+
+    .encabezado h2 {
+        font-size: 1.5rem;
+    }
+
+    .barra-fondo {
+        width: 80px;
     }
 
 }
 
-/* RESPONSIVE CELULAR */
+/* ==========================
+   CELULAR
+========================== */
 
 @media (max-width: 480px) {
 
     .encabezado h2 {
-        font-size: 20px;
+        font-size: 1.2rem;
     }
 
     .encabezado p {
-        font-size: 14px;
+        font-size: 0.85rem;
     }
 
     .tabla-videojuegos {
-        min-width: 700px;
+        min-width: 750px;
     }
 
 }
